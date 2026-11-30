@@ -2,13 +2,7 @@ JAGRUTHI | IssueManager-26
 
 Intelligent Civic Issue Reporting and Resolution Management System
 
-"React" (https://img.shields.io/badge/React-18-61DAFB?logo=react)
-"TypeScript" (https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)
-"Vite" (https://img.shields.io/badge/Vite-5-646CFF?logo=vite)
-"Tailwind CSS" (https://img.shields.io/badge/Tailwind-CSS-06B6D4?logo=tailwindcss)
-"Supabase" (https://img.shields.io/badge/Supabase-Integration-3FCF8E?logo=supabase)
-"Vercel" (https://img.shields.io/badge/Deployment-Vercel-black?logo=vercel)
-"Status" (https://img.shields.io/badge/Status-Prototype-oranges
+
 
 GitHub Repository: https://github.com/Tarunguduri/issuermanager-26
 
